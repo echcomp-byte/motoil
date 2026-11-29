@@ -28,6 +28,12 @@ Running record. Newest run on top. Ideas listed under "Pitched" must never be pi
 
 ---
 
+## Run 14 — 2026-11-29 (recurrence check only)
+
+- One new day of data (2026-11-27, US Thanksgiving): 2 low-star reviews in total on tracked apps. One Moovit subscriber reports still seeing ads. No status changes, no new ideas.
+
+---
+
 ## Run 13 — 2026-11-28 (recurrence check only)
 
 - One new day of data (2026-11-26): 19 US and 5 Israeli low-star reviews on tracked apps.

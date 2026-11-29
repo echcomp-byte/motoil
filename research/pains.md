@@ -285,3 +285,7 @@ One new day of data (2026-11-26): 19 US and 5 Israeli low-star reviews on tracke
 Verified quotes:
 - P39 [14836823669] Paprika Recipe Manager 4, 2026-11-26, secretgoldfish: "I paid for this app. Now it’s free with the features locked behind a monthly membership."
 - P46 [14837231914] Moovit, 2026-11-26, Avrumiel..: "אי אפשר לתפקד עם האפליקציה אם לא משלמים, בלי סוף פרסומות."
+
+## Run 14 — 2026-11-29 (recurrence check only)
+
+One new day of data (2026-11-27, US Thanksgiving): 1 US and 1 Israeli low-star review on tracked apps. One more Moovit complaint (a paying subscriber still sees ads, review 14840096296). Nothing on any other tracked pain. The One Zero lookup failed and was skipped. No status changes.
